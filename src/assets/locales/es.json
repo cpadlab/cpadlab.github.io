@@ -1,9 +1,14 @@
 {
     "pages": {
-        "hero": {
-            "title": "¡Hola! Soy <personal>Carlos Padilla</personal>, construyo software, automatizo lo tedioso y rompo cosas por el camino.",
-            "summary": "Mi trabajo abarca sistemas backend, interfaces y herramientas con IA. Actualmente desarrollando ciberseguridad en <trc>Grupo TRC</trc>, y escribiendo sobre lo que aprendo.",
-            "contact": "Puedes encontrarme en <github>GitHub</github>, <linkedin>LinkedIn</linkedin> o por <email>correo</email>."
+        "home": {
+            "hero": {
+                "title": "¡Hola! Soy <personal>Carlos Padilla</personal>, construyo software, automatizo lo tedioso y rompo cosas por el camino.",
+                "summary": "Mi trabajo abarca sistemas backend, interfaces y herramientas con IA. Actualmente desarrollando ciberseguridad en <trc>Grupo TRC</trc>, y escribiendo sobre lo que aprendo.",
+                "contact": "Puedes encontrarme en <github>GitHub</github>, <linkedin>LinkedIn</linkedin> o por <email>correo</email>."
+            },
+            "experience": {
+                
+            }
         }
     }
 }

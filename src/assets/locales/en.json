@@ -1,9 +1,14 @@
 {
     "pages": {
-        "hero": {
-            "title": "Hi! I'm <personal>Carlos Padilla</personal>, I build software, automate the tedious stuff, and break things along the way.",
-            "summary": "My work spans backend systems, interfaces and AI-powered tools. Currently hacking away on dev and security automations at <trc>Grupo TRC</trc>, and writing about what I learn.",
-            "contact": "You can reach me on <github>GitHub</github>, <linkedin>LinkedIn</linkedin> or by <email>email</email>."
+        "home": {
+            "hero": {
+                "title": "Hi! I'm <personal>Carlos Padilla</personal>, I build software, automate the tedious stuff, and break things along the way.",
+                "summary": "My work spans backend systems, interfaces and AI-powered tools. Currently hacking away on dev and security automations at <trc>Grupo TRC</trc>, and writing about what I learn.",
+                "contact": "You can reach me on <github>GitHub</github>, <linkedin>LinkedIn</linkedin> or by <email>email</email>."
+            },
+            "experience": {
+                
+            }
         }
     }
 }
