@@ -1,6 +1,24 @@
 import type { Metadata } from "next";
+import { Hedvig_Letters_Sans, Hedvig_Letters_Serif, IBM_Plex_Mono } from "next/font/google";
 
 import "./globals.css";
+
+const hedvigSans = Hedvig_Letters_Sans({
+    variable: "--font-hedvig-sans",
+    subsets: ["latin"],
+    weight: "400"
+});
+
+const hedvigSerif = Hedvig_Letters_Serif({
+    variable: "--font-hedvig-serif",
+    subsets: ["latin"]
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+    variable: "--font-ibm-plex-mono",
+    subsets: ["latin"],
+    weight: ["400", "500", "600", "700"],
+});
 
 export const metadata: Metadata = {
     title: "Create Next App",
@@ -9,8 +27,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
     return (
-        <html lang="en" className={`h-full antialiased`}>
-            <body className="min-h-full flex flex-col">{children}</body>
+        <html lang="en" className={`${hedvigSans.variable} ${hedvigSerif.variable} ${ibmPlexMono.variable} h-full antialiased`}>
+            <body className="min-h-full flex flex-col font-sans">{children}</body>
         </html>
     );
 }

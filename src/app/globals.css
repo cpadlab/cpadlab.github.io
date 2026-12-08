@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme inline {
+    --font-sans: var(--font-hedvig-sans), sans-serif;
+    --font-serif: var(--font-hedvig-serif), serif;
+    --font-mono: var(--font-ibm-plex-mono), monospace;
+}
