@@ -1,7 +1,25 @@
 @import "tailwindcss";
 
 @theme inline {
+    
     --font-sans: var(--font-hedvig-sans), sans-serif;
     --font-serif: var(--font-hedvig-serif), serif;
     --font-mono: var(--font-ibm-plex-mono), monospace;
+
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-primary: var(--primary);
+    --color-border: var(--border);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --primary: oklch(0.553 0.195 38.402);
+    --border: oklch(0.922 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
 }
