@@ -9,6 +9,23 @@
             "experience": {
                 
             }
+        },
+        "blog": {
+            "back_to_home": "Volver al inicio",
+            "title": "Una colección de cosas que he <serif>aprendido, construido y roto</serif>.",
+            "description": "Artículos técnicos, investigación en seguridad, tutoriales de desarrollo y notas sobre lo que voy explorando.",
+            "sections": {
+                "articles": {
+                    "title": "Todos los artículos",
+                    "description": "Explora todo lo que he publicado, desde notas técnicas hasta aprendizajes personales.",
+                    "empty_message": "No hay artículos disponibles."
+                }
+            },
+            "posts_count": "{count} publicaciones"
+        },
+        "post": {
+            "back_to_blog": "Volver al blog",
+            "reading_time": "{minutes} min de lectura"
         }
     }
 }

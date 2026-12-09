@@ -9,6 +9,23 @@
             "experience": {
                 
             }
+        },
+        "blog": {
+            "back_to_home": "Back to home",
+            "title": "A collection of things I've <serif>learned, built and broken</serif>.",
+            "description": "Technical writeups, security research, development tutorials and notes from the things I explore along the way.",
+            "sections": {
+                "articles": {
+                    "title": "All articles",
+                    "description": "Browse everything I've published, from technical notes to personal learnings.",
+                    "empty_message": "No articles available."
+                }
+            },
+            "posts_count": "{count} posts"
+        },
+        "post": {
+            "back_to_blog": "Back to blog",
+            "reading_time": "{minutes} min read"
         }
     }
 }
