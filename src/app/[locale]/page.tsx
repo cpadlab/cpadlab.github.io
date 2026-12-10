@@ -10,6 +10,9 @@ export default function Home() {
                 <div className="h-px bg-border w-full md:max-w-[80%]" />
             </div>
             <HomeLaboratoriesSection />
+            <div className="flex justify-center mx-4">
+                <div className="h-px bg-border w-full md:max-w-[80%]" />
+            </div>
             <HomeExperienceSection />
         </div>
     );

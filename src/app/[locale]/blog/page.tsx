@@ -23,10 +23,12 @@ export default async function BlogPage({ params }: Props) {
 	const articles = getPostsByCategory(locale, "Article");
 
 	return (
-		<main className="selection:bg-primary selection:text-background">
-			<BlogHeroSection />
-			<div className="h-px mx-4 bg-border" />
-			<BlogArticlesSection needCategory={false} title={t("sections.articles.title")} description={t("sections.articles.description")} posts={articles} emptyMessage={t("sections.articles.empty_message")} />
-		</main>
+		<div className="md:max-w-[80%] mx-auto">
+			<main className="selection:bg-primary selection:text-background">
+				<BlogHeroSection />
+				<div className="h-px mx-4 bg-border" />
+				<BlogArticlesSection needCategory={false} title={t("sections.articles.title")} description={t("sections.articles.description")} posts={articles} emptyMessage={t("sections.articles.empty_message")} />
+			</main>
+		</div>
 	);
 }

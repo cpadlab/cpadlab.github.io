@@ -11,15 +11,17 @@ export const HomeExperienceSection = async () => {
 
 
     return (
-        <section className="m-4 space-y-2 mx-auto selection:bg-primary selection:text-background grid md:grid-cols-3 md:gap-8 px-4 py-4">
-            
-            <h2 className="font-serif md:text-2xl text-lg">Where I've been building things</h2>
-            <ul className="divide-y divide-border col-span-2 space-y-2">
-                {data.map((item, index) => (
-                    <ExperienceCard key={index} data={item} />
-                ))}
-            </ul>
+        <div className="md:max-w-[80%] mx-auto">
+            <section className="m-4 space-y-2 mx-auto selection:bg-primary selection:text-background grid md:grid-cols-3 md:gap-8 px-4 py-4">
+                
+                <h2 className="font-serif md:text-2xl text-lg">Where I've been building things</h2>
+                <ul className="divide-y divide-border col-span-2 space-y-2">
+                    {data.map((item, index) => (
+                        <ExperienceCard key={index} data={item} />
+                    ))}
+                </ul>
 
-        </section>
+            </section>
+        </div>
     )
 }
