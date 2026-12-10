@@ -93,9 +93,10 @@ export default async function LocaleLayout({ children, params }: Props) {
 							'ad_personalization': hasConsent ? 'granted' : 'denied'
 						});
 						gtag('js', new Date());
+						gtag('config', 'GTM-KMFCHKPF');
 					`}
 				</Script>
-				<Script id="gtm-script" src="https://www.googletagmanager.com/gtm.js?id=GTM-KMFCHKPF" strategy="afterInteractive" />
+				<Script id="gtm-script" src="https://www.googletagmanager.com/gtag/js?id=GTM-KMFCHKPF" strategy="afterInteractive" />
 			</head>
 			<body className="min-h-full flex flex-col font-sans">
 				<NextIntlClientProvider messages={messages}>
