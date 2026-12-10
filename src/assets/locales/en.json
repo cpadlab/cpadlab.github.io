@@ -3,6 +3,17 @@
         "header": {
             "home": "Home",
             "blog": "Blog"
+        },
+        "footer": {
+            "tagline": "Building software, security automations, and AI-powered tools from Almería, Spain.",
+            "explore": "Explore",
+            "connect": "Connect",
+            "home": "Home",
+            "blog": "Blog",
+            "cookie_policy": "Cookie Policy",
+            "based_in": "Almería, Spain —",
+            "rights": "All rights reserved.",
+            "opens_in_new_tab": "{name} (opens in new tab)"
         }
     },
     "pages": {

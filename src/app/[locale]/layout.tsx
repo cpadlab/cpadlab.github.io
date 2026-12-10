@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { routing } from "@/i18n/routing";
+import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 
 const hedvigSans = Hedvig_Letters_Sans({
@@ -51,9 +52,10 @@ export default async function LocaleLayout({ children, params }: Props) {
             <body className="min-h-full flex flex-col font-sans">
                 <NextIntlClientProvider messages={messages}>
                     <Header />
-                    <main>
+                    <main className="flex-1">
                         {children}
                     </main>
+                    <Footer />
                 </NextIntlClientProvider>
             </body>
         </html>

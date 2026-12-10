@@ -3,6 +3,17 @@
         "header": {
             "home": "Inicio",
             "blog": "Blog"
+        },
+        "footer": {
+            "tagline": "Construyendo software, automatizaciones de seguridad y herramientas con IA desde Almería, España.",
+            "explore": "Explorar",
+            "connect": "Conectar",
+            "home": "Inicio",
+            "blog": "Blog",
+            "cookie_policy": "Política de cookies",
+            "based_in": "Almería, España —",
+            "rights": "Todos los derechos reservados.",
+            "opens_in_new_tab": "{name} (se abre en una nueva pestaña)"
         }
     },
     "pages": {
