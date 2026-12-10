@@ -14,6 +14,41 @@
             },
             "experience": {
                 
+            },
+            "laboratories": {
+                "title": "Laboratorios",
+                "description": "Un espacio para la experimentación, la exploración y la ingeniería independiente.",
+                "labels": {
+                    "domain": "Dominio",
+                    "core": "Núcleo",
+                    "methods": "Métodos",
+                    "focus": "Enfoque"
+                },
+                "actions": {
+                    "source_code": "Código Fuente",
+                    "read_article": "Leer Artículo"
+                },
+                "pde": {
+                    "title": "Pattern Discovery Engine",
+                    "description": "Un laboratorio y librería en Python que explora el machine learning clásico, el descubrimiento de patrones y la detección conformal de anomalías desde primeros principios—sin LLMs ni atajos de caja negra.",
+                    "domain": "Machine Learning Estadístico",
+                    "methods": {
+                        "clustering": "Clustering",
+                        "conformal": "Predicción Conformal"
+                    },
+                    "focus": {
+                        "anomaly": "Detección de Anomalías",
+                        "pattern": "Minería de Patrones"
+                    }
+                },
+                "ftp": {
+                    "title": "Fine Tuning Pipeline",
+                    "description": "Un toolkit en Python de extremo a extremo para adaptar pequeños modelos de lenguaje, automatizando la generación de datasets sintéticos, fine-tuning con QLoRA y despliegue local de modelos.",
+                    "domain": "Ingeniería de LLMs",
+                    "methods": {
+                        "synthetic": "Datos Sintéticos"
+                    }
+                }
             }
         },
         "blog": {
