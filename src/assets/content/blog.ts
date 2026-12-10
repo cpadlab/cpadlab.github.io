@@ -22,6 +22,23 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 			url: "/posts/engineering-the-hive-soc-sentinel",
 		}, */
 		{
+			id: "fine-tuning-pipeline",
+			title: "When RAG Falls Short: Engineering, Failures, and Reality Behind Fine Tuning Pipeline",
+			date: "Dec 4, 2026",
+			description: "Why I built a local Python toolkit to fine-tune SLMs with QLoRA and Ollama—where Phase 1 flew, where Phase 2 broke, and what it took to ask two questions.",
+			category: "Article",
+			cover: "/images/blog/fine-tuning-pipeline/02-pipeline-architecture-en.jpeg",
+			tags: [
+				"Python",
+				"SLM",
+				"QLoRA",
+				"Ollama",
+				"RAG",
+				"Fine-Tuning",
+			],
+			url: "/posts/fine-tuning-pipeline",
+		},
+		{
 			id: "pattern-discovery-engine",
 			title: "From Machine Learning Experiments to a Python Pattern Discovery Library",
 			date: "Nov 11, 2026",
@@ -57,6 +74,23 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 			],
 			url: "/posts/engineering-the-hive-soc-sentinel",
 		}, */
+		{
+			id: "fine-tuning-pipeline",
+			title: "Cuando el RAG se queda corto: ingeniería, errores y realidad detrás de Fine Tuning Pipeline",
+			date: "Dec 4, 2026",
+			description: "Por qué monté un toolkit en Python para adaptar SLMs con QLoRA y Ollama: dónde la Fase 1 voló, dónde la Fase 2 falló y lo que costó hacerle dos preguntas.",
+			category: "Article",
+			cover: "/images/blog/fine-tuning-pipeline/02-pipeline-architecture-es.jpeg",
+			tags: [
+				"Python",
+				"SLM",
+				"QLoRA",
+				"Ollama",
+				"RAG",
+				"Fine-Tuning",
+			],
+			url: "/posts/fine-tuning-pipeline",
+		},
 		{
 			id: "pattern-discovery-engine",
 			title: "De experimentos de Machine Learning a una biblioteca de detección de patrones en Python",

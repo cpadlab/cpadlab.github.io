@@ -23,12 +23,12 @@ export const BlogArticlesSection = async ({
 	const headingId = `blog-${title.toLowerCase().replace(/\s+/g, "-")}`;
 
 	return (
-		<section aria-labelledby={headingId} className="m-4 space-y-2 mx-auto selection:bg-primary selection:text-background grid md:grid-cols-3 md:gap-8 gap-4 px-4 py-4">
+		<section aria-labelledby={headingId} className="m-4 space-y-2 mx-auto selection:bg-primary selection:text-background grid md:grid-cols-3 grid-cols-1 md:gap-8 gap-4 px-4 py-4">
 			
 			<div className="space-y-2">
 				<h2 id={headingId} className="font-serif md:text-2xl text-lg">{title}</h2>
 				<p className="text-foreground/50">{description}</p>
-				<p className="font-mono text-xs text-muted-foreground">
+				<p className="font-mono text-xs text-muted-foreground w-full">
 					{t("posts_count", {
 						count: posts.length.toString().padStart(2, "0"),
 					})}

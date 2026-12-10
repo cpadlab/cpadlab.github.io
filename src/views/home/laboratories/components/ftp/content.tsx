@@ -53,6 +53,7 @@ export const FineTuningPipelineContent = async () => {
 
             <div className="flex items-center gap-2 text-xs text-background">
                 <ButtonLink label={t("actions.source_code")} href="https://github.com/cpadlab/ft-pipeline" />
+                <ButtonLink className="bg-border! text-foreground!" label={t("actions.read_article")} href="/posts/fine-tuning-pipeline" />
             </div>
 
         </div>
