@@ -3,7 +3,7 @@ import type { BlogPostList } from "@/types/blog";
 
 export const blogPosts: Record<Locale, BlogPostList> = {
 	en: [
-		{
+		/* {
 			id: "engineering-the-hive-soc-sentinel",
 			title: "Why One Model Wasn't Enough: Engineering the Hive Behind SOC Sentinel",
 			date: "Dec 9, 2026",
@@ -20,7 +20,7 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 				"LLMOps",
 			],
 			url: "/posts/engineering-the-hive-soc-sentinel",
-		},
+		}, */
 		{
 			id: "pattern-discovery-engine",
 			title: "From Machine Learning Experiments to a Python Pattern Discovery Library",
@@ -39,7 +39,7 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 		},
 	],
 	es: [
-		{
+		/* {
 			id: "engineering-the-hive-soc-sentinel",
 			title: "Por qué un solo modelo no bastaba: ingeniería detrás del Hive de SOC Sentinel",
 			date: "Dec 9, 2026",
@@ -56,7 +56,7 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 				"LLMOps",
 			],
 			url: "/posts/engineering-the-hive-soc-sentinel",
-		},
+		}, */
 		{
 			id: "pattern-discovery-engine",
 			title: "De experimentos de Machine Learning a una biblioteca de detección de patrones en Python",

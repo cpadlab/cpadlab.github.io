@@ -12,7 +12,7 @@ export const HomeExperienceSection = async () => {
 		<div className="md:max-w-[80%] mx-auto">
 			<section className="m-4 space-y-6 mx-auto selection:bg-primary selection:text-background px-4 py-4">
 				
-				<div className="flex flex-col md:flex-row md:items-baseline justify-between gap-2 border-b border-border pb-4">
+				<div className="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
 					<h2 className="font-serif md:text-2xl text-lg"><span className="text-primary">02.</span> {t("title")}</h2>
 					<p className="text-xs uppercase text-muted-foreground">{t("span")}</p>
 				</div>
@@ -22,7 +22,7 @@ export const HomeExperienceSection = async () => {
 						<ExperienceCard key={item.company} data={item} projectsLabel={t("projects_label")} />
 					))}
 				</ul>
-				
+
 			</section>
 		</div>
 	);

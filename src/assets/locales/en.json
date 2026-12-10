@@ -17,6 +17,13 @@
                 "span": "2023 — Present · Development & Cybersecurity",
                 "projects_label": "Projects"
             },
+            "writing": {
+                "title": "Writing",
+                "view_all": "View all articles",
+                "latest": "Latest",
+                "read_article": "Read article",
+                "reading_time": "{minutes} min read"
+            },
             "laboratories": {
                 "title": "Laboratories",
                 "description": "A space for experimentation, exploration and independent engineering.",
