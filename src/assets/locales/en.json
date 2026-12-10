@@ -1,4 +1,18 @@
 {
+    "metadata": {
+        "title": {
+            "default": "Carlos Padilla | Software & Cybersecurity Engineer",
+            "template": "%s | Carlos Padilla"
+        },
+        "description": "Portfolio of Carlos Padilla — software engineering, cybersecurity automations (SOAR), Python libraries, and AI-powered tools.",
+        "application_name": "Carlos Padilla Portfolio",
+        "open_graph": {
+            "locale": "en_US",
+            "site_name": "Carlos Padilla",
+            "title": "Carlos Padilla | Software & Cybersecurity Engineer",
+            "description": "Portfolio of Carlos Padilla — software engineering, cybersecurity automations (SOAR), Python libraries, and AI-powered tools."
+        }
+    },
     "components": {
         "header": {
             "home": "Home",
@@ -27,6 +41,10 @@
     },
     "pages": {
         "home": {
+            "metadata": {
+                "title": "Carlos Padilla | Software & Cybersecurity Engineer",
+                "description": "Software, cybersecurity automations at Grupo TRC, independent Python laboratories, and technical writing."
+            },
             "hero": {
                 "title": "Hi! I'm <personal>Carlos Padilla</personal>, I build software, automate the tedious stuff, and break things along the way.",
                 "summary": "My work spans backend systems, interfaces and AI-powered tools. Currently hacking away on dev and security automations at <trc>Grupo TRC</trc>, and writing about what I learn.",
@@ -81,6 +99,10 @@
             }
         },
         "blog": {
+            "metadata": {
+                "title": "Blog",
+                "description": "Technical writeups, security research, development tutorials and notes from the things I explore along the way."
+            },
             "back_to_home": "Back to home",
             "title": "A collection of things I've <serif>learned, built and broken</serif>.",
             "description": "Technical writeups, security research, development tutorials and notes from the things I explore along the way.",
@@ -98,6 +120,10 @@
             "reading_time": "{minutes} min read"
         },
         "cookies": {
+            "metadata": {
+                "title": "Cookie Policy",
+                "description": "Detailed information about the cookies and analytical tools used on this website."
+            },
             "back_to_home": "Back to home",
             "title": "Cookie Policy",
             "last_updated": "Last updated: December 2026. This policy explains what cookies are, how they are used, and how you can control them.",
@@ -147,6 +173,16 @@
                     "description": "You can also prevent cookies from being placed on your browser by adjusting your browser settings (Chrome, Firefox, Safari, Edge, etc.)."
                 }
             }
+        },
+        "not_found": {
+            "metadata": {
+                "title": "404 - Page Not Found",
+                "description": "The page you are looking for does not exist or has been moved."
+            },
+            "status": "Status 404",
+            "title": "404: Lost in the code.",
+            "description": "It looks like you've reached a dead end. But don't worry—there's still plenty of code to explore.",
+            "cta": "Let's keep exploring"
         }
     }
 }

@@ -1,4 +1,18 @@
 {
+    "metadata": {
+        "title": {
+            "default": "Carlos Padilla | Ingeniero de Software y Ciberseguridad",
+            "template": "%s | Carlos Padilla"
+        },
+        "description": "Portfolio de Carlos Padilla — ingeniería de software, automatización en ciberseguridad (SOAR), librerías en Python y herramientas con IA.",
+        "application_name": "Portfolio de Carlos Padilla",
+        "open_graph": {
+            "locale": "es_ES",
+            "site_name": "Carlos Padilla",
+            "title": "Carlos Padilla | Ingeniero de Software y Ciberseguridad",
+            "description": "Portfolio de Carlos Padilla — ingeniería de software, automatización en ciberseguridad (SOAR), librerías en Python y herramientas con IA."
+        }
+    },
     "components": {
         "header": {
             "home": "Inicio",
@@ -27,6 +41,10 @@
     },
     "pages": {
         "home": {
+            "metadata": {
+                "title": "Carlos Padilla | Ingeniero de Software y Ciberseguridad",
+                "description": "Software, automatizaciones de ciberseguridad en Grupo TRC, laboratorios independientes en Python y artículos técnicos."
+            },
             "hero": {
                 "title": "¡Hola! Soy <personal>Carlos Padilla</personal>, construyo software, automatizo lo tedioso y rompo cosas por el camino.",
                 "summary": "Mi trabajo abarca sistemas backend, interfaces y herramientas con IA. Actualmente desarrollando ciberseguridad en <trc>Grupo TRC</trc>, y escribiendo sobre lo que aprendo.",
@@ -81,6 +99,10 @@
             }
         },
         "blog": {
+            "metadata": {
+                "title": "Blog",
+                "description": "Artículos técnicos, investigación en seguridad, tutoriales de desarrollo y notas sobre lo que voy explorando."
+            },
             "back_to_home": "Volver al inicio",
             "title": "Una colección de cosas que he <serif>aprendido, construido y roto</serif>.",
             "description": "Artículos técnicos, investigación en seguridad, tutoriales de desarrollo y notas sobre lo que voy explorando.",
@@ -98,6 +120,10 @@
             "reading_time": "{minutes} min de lectura"
         },
         "cookies": {
+            "metadata": {
+                "title": "Política de Cookies",
+                "description": "Información detallada sobre las cookies y herramientas analíticas utilizadas en este sitio web."
+            },
             "back_to_home": "Volver al inicio",
             "title": "Política de Cookies",
             "last_updated": "Última actualización: Diciembre de 2026. Esta política explica qué son las cookies, cómo se utilizan y cómo puedes controlarlas.",
@@ -147,6 +173,16 @@
                     "description": "También puedes bloquear el uso de cookies ajustando la configuración de tu navegador (Chrome, Firefox, Safari, Edge, etc.)."
                 }
             }
+        },
+        "not_found": {
+            "metadata": {
+                "title": "404 - Página no encontrada",
+                "description": "La página que buscas no existe o ha sido movida."
+            },
+            "status": "Estado 404",
+            "title": "404: Perdido en el código.",
+            "description": "Parece que has llegado a un callejón sin salida. Pero no te preocupes, todavía queda mucho código por explorar.",
+            "cta": "Sigamos explorando"
         }
     }
 }
