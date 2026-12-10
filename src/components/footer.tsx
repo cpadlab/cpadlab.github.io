@@ -80,12 +80,12 @@ export const Footer = () => {
 								</Link>
 							</li>
 							<li>
-								<Link href="/blog" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50" >
+								<Link href="/blog" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
 									<span>{t("blog")}</span>
 								</Link>
 							</li>
 							<li>
-								<Link href="/cookies" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50" >
+								<Link href="/cookies" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
 									<span>{t("cookie_policy")}</span>
 								</Link>
 							</li>
@@ -99,7 +99,7 @@ export const Footer = () => {
 								const isEmail = item.type === "email";
 								return (
 									<li key={item.name}>
-										<a href={item.url} {...(!isEmail && { target: "_blank", rel: "noopener noreferrer external me", })} aria-label={isEmail ? `${item.name} (${item.url.replace("mailto:", "")})` : t("opens_in_new_tab", {name: item.name }) } className="inline-flex items-center gap-1 text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
+										<a href={item.url} {...(!isEmail && { target: "_blank", rel: "noopener noreferrer external me" })} aria-label={isEmail ? `${item.name} (${item.url.replace("mailto:", "")})` : t("opens_in_new_tab", { name: item.name })} className="inline-flex items-center gap-1 text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
 											<span>{item.name}</span>
 											{!isEmail && (
 												<ArrowUpRightIcon aria-hidden="true" className="size-3.5 text-muted-foreground" />
@@ -115,9 +115,13 @@ export const Footer = () => {
 
 				<div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground">
 					<p>© {currentYear} Carlos Padilla. {t("rights")}</p>
-					<Link href="/cookies" className="w-fit transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
-						{t("cookie_policy")}
-					</Link>
+					<div className="flex flex-wrap items-center gap-4">
+						<a href="/rss.xml" className="w-fit transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">RSS</a>
+						<a href="/atom.xml" className="w-fit transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">Atom</a>
+						<Link href="/cookies" className="w-fit transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
+							{t("cookie_policy")}
+						</Link>
+					</div>
 				</div>
 				
 			</div>
