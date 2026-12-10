@@ -4,11 +4,28 @@ import type { BlogPostList } from "@/types/blog";
 export const blogPosts: Record<Locale, BlogPostList> = {
 	en: [
 		{
+			id: "engineering-the-hive-soc-sentinel",
+			title: "Why One Model Wasn't Enough: Engineering the Hive Behind SOC Sentinel",
+			date: "Dec 9, 2026",
+			description:
+				"Internal architecture, local inference bottlenecks, task DAGs, SLM/LLM routing, and GridFS artifacts behind SOC Sentinel's multi-agent orchestration engine.",
+			category: "Article",
+			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-architecture-stack-en.png",
+			tags: [
+				"Multi-Agent Systems",
+				"Local AI",
+				"Cybersecurity",
+				"Python",
+				"RAG",
+				"LLMOps",
+			],
+			url: "/posts/engineering-the-hive-soc-sentinel",
+		},
+		{
 			id: "pattern-discovery-engine",
 			title: "From Machine Learning Experiments to a Python Pattern Discovery Library",
 			date: "Nov 11, 2026",
-			description:
-				"The development of Pattern Discovery Engine: clustering, anomaly detection, conformal calibration, and pattern learning.",
+			description: "The development of Pattern Discovery Engine: clustering, anomaly detection, conformal calibration, and pattern learning.",
 			category: "Article",
 			cover: "/images/blog/pattern-discovery-engine/01-clustering-pca-hdbscan-en.png",
 			tags: [
@@ -23,11 +40,28 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 	],
 	es: [
 		{
+			id: "engineering-the-hive-soc-sentinel",
+			title: "Por qué un solo modelo no bastaba: ingeniería detrás del Hive de SOC Sentinel",
+			date: "Dec 9, 2026",
+			description:
+				"Arquitectura interna, cuellos de botella en inferencia local, DAGs de tareas, enrutamiento SLM/LLM y artefactos GridFS detrás del motor multi-agente de SOC Sentinel.",
+			category: "Article",
+			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-architecture-stack-es.png",
+			tags: [
+				"Sistemas Multi-Agente",
+				"IA Local",
+				"Ciberseguridad",
+				"Python",
+				"RAG",
+				"LLMOps",
+			],
+			url: "/posts/engineering-the-hive-soc-sentinel",
+		},
+		{
 			id: "pattern-discovery-engine",
 			title: "De experimentos de Machine Learning a una biblioteca de detección de patrones en Python",
 			date: "Nov 11, 2026",
-			description:
-				"El desarrollo de Pattern Discovery Engine: clustering, detección de anomalías, calibración conformal y aprendizaje de patrones.",
+			description: "El desarrollo de Pattern Discovery Engine: clustering, detección de anomalías, calibración conformal y aprendizaje de patrones.",
 			category: "Article",
 			cover: "/images/blog/pattern-discovery-engine/01-clustering-pca-hdbscan-es.png",
 			tags: [
