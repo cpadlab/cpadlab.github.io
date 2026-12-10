@@ -1,4 +1,10 @@
 {
+    "components": {
+        "header": {
+            "home": "Home",
+            "blog": "Blog"
+        }
+    },
     "pages": {
         "home": {
             "hero": {
