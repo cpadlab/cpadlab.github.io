@@ -48,7 +48,7 @@ export const HomeWritingSection = async () => {
 				</div>
 
 				<div>
-					<Link href="/blog" className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-muted-foreground transition-colors hover:text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground/50">
+					<Link href="/blog" className="inline-flex items-center gap-1.5 text-xs uppercase text-muted-foreground transition-colors hover:text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground/50">
 						<span>{t("view_all")}</span>
 						<ArrowRightIcon aria-hidden="true" className="size-3.5" />
 					</Link>

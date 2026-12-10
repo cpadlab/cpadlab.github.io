@@ -72,7 +72,7 @@ export const Footer = () => {
 					</div>
 
 					<nav aria-label={t("explore")} className="md:col-span-3 space-y-3">
-						<p className="text-xs uppercase tracking-wider text-muted-foreground">{t("explore")}</p>
+						<p className="text-xs uppercase text-muted-foreground">{t("explore")}</p>
 						<ul className="space-y-2 text-sm">
 							<li>
 								<Link href="/" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
@@ -93,7 +93,7 @@ export const Footer = () => {
 					</nav>
 
 					<nav aria-label={t("connect")} className="md:col-span-3 space-y-3">
-						<p className="text-xs uppercase tracking-wider text-muted-foreground">{t("connect")}</p>
+						<p className="text-xs uppercase text-muted-foreground">{t("connect")}</p>
 						<ul className="space-y-2 text-sm">
 							{socialMediaLinks.map((item) => {
 								const isEmail = item.type === "email";

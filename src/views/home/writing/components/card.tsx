@@ -33,7 +33,7 @@ export const HomeWritingCard = async ({
 			<div className="space-y-4">
 				
 				<div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
-					<span className="uppercase tracking-wider text-foreground/70">{t("latest")}</span>
+					<span className="uppercase text-foreground/70">{t("latest")}</span>
 					<div className="flex items-center gap-2">
 						<time dateTime={post.date}>{formatDate(post.date, locale)}</time>
 						{readingTimeMinutes !== null && (
