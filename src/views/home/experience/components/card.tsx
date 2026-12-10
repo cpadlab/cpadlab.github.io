@@ -1,42 +1,62 @@
-import { type WorkExperience } from "@/types/experience"
-import { BriefcaseIcon, DotIcon, GitBranchIcon } from "@keyline-icons/react"
+import type { WorkExperience } from "@/types/experience";
 
 interface Props {
-    data: WorkExperience
+	data: WorkExperience;
+	projectsLabel: string;
 }
 
-export const ExperienceCard = ({ data } : Props) => {
-    return (
-        <li className="pb-2 space-y-1">
-            
-            <div className="flex md:flex-row flex-col-reverse flex-wrap md:items-center md:gap-2">
-                <p className="text-foreground/50">{data.dates} <i>({data.location})</i></p>
-                <div className="flex flex-wrap items-center gap-2">
-                    <a href={data.url} target="_blank" rel="noopener noreferrer" className="font-serif transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap">
-                        <img className="size-4 inline-block align-[-2px] mr-1 rounded-sm" src={data.logo} alt={`${data.company} Logo`} />
-                        <span className="text-foreground">{data.company}</span>
-                    </a>
-                    <p>{data.job}</p>
-                </div>
-            </div>
+export const ExperienceCard = ({ data, projectsLabel }: Props) => {
+	
+	const hasProjects = Boolean(data.projects && data.projects.length > 0);
 
-            {data.projects && (
-                <div className="text-foreground/50 space-y-1">
-                    <p className="font-bold">Projects:</p>
-                    <ul className="list-disc pl-8 space-y-1">
-                        {data.projects.map((item, index) => (
-                            <li key={index}>
-                                <div className="flex items-center gap-1.5">
-                                    <p>{item.year}</p>
-                                    <p>{item.name}</p>
-                                </div>
-                                <p>{item.description}</p>
-                            </li>
-                        ))}
-                    </ul>
-                </div>
-            )}
-            
-        </li>
-    )
-}
+	if (hasProjects && data.projects) {
+		return (
+			<li className="py-6 first:pt-0 last:pb-0">
+				<div className="grid md:grid-cols-3 gap-6 md:gap-8">
+					
+					<div className="space-y-1.5">
+						<p className="text-xs text-muted-foreground">{data.dates} · {data.location}</p>
+						<div>
+							<a href={data.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-serif md:text-2xl text-xl text-foreground transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50">
+								<img className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`} />
+								<span>{data.company}</span>
+							</a>
+						</div>
+						<p className="text-sm text-foreground/75">{data.job}</p>
+					</div>
+
+					<div className="md:col-span-2 space-y-3">
+						<p className="text-[11px] uppercase text-muted-foreground">{projectsLabel}</p>
+						<ul className="divide-y divide-border">
+							{data.projects.map((item) => (
+								<li key={item.name} className="grid sm:grid-cols-5 gap-1.5 sm:gap-6 py-4 first:pt-0 last:pb-0">
+									<div className="sm:col-span-2 space-y-0.5">
+										<h3 className="font-serif text-lg text-foreground leading-snug">{item.name}</h3>
+										<p className="text-xs text-muted-foreground">{item.year}</p>
+									</div>
+									<p className="sm:col-span-3 text-sm text-foreground/75 leading-relaxed">{item.description}</p>
+								</li>
+							))}
+						</ul>
+					</div>
+
+				</div>
+			</li>
+		);
+	}
+
+	return (
+		<li className="py-5 last:pb-0">
+			<div className="grid md:grid-cols-3 gap-2 md:gap-8 md:items-center">
+				<p className="text-xs text-muted-foreground">{data.dates} · {data.location}</p>
+				<div>
+					<a href={data.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-serif md:text-xl text-lg text-foreground transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50">
+						<img className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`}/>
+						<span>{data.company}</span>
+					</a>
+				</div>
+				<p className="text-sm text-foreground/75 md:text-right">{data.job}</p>
+			</div>
+		</li>
+	);
+};

@@ -13,7 +13,9 @@
                 "contact": "Puedes encontrarme en <github>GitHub</github>, <linkedin>LinkedIn</linkedin> o por <email>correo</email>."
             },
             "experience": {
-                
+                "title": "Donde he estado construyendo",
+                "span": "2023 — Presente · Desarrollo y Ciberseguridad",
+                "projects_label": "Proyectos"
             },
             "laboratories": {
                 "title": "Laboratorios",

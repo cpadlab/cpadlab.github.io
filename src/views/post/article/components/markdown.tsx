@@ -150,7 +150,7 @@ const components: Components = {
 
 export async function MarkdownRenderer({ content }: MarkdownRendererProps) {
 	return (
-		<div className="w-full min-w-0 prose prose-neutral max-w-none prose-img:max-w-full prose-img:h-auto prose-headings:font-serif prose-headings:font-normal prose-headings:tracking-tight prose-p:leading-relaxed prose-li:leading-relaxed prose-hr:border-border prose-blockquote:border-primary prose-blockquote:text-muted-foreground prose-strong:text-foreground">
+		<div className="w-full min-w-0 prose prose-neutral max-w-none prose-img:max-w-full prose-img:h-auto prose-headings:font-serif prose-headings:font-normal prose-p:leading-relaxed prose-li:leading-relaxed prose-hr:border-border prose-blockquote:border-primary prose-blockquote:text-muted-foreground prose-strong:text-foreground">
 			<MarkdownAsync remarkPlugins={[remarkGfm]} components={components}>
 				{content}
 			</MarkdownAsync>
