@@ -7,6 +7,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { CookieBanner } from "@/components/cookies";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { WebVitals } from "@/components/web-vitals";
 import { getAlternateLanguages, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/utils/feeds";
@@ -77,7 +78,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 	return (
 		<html lang={locale} className={`${hedvigSans.variable} ${hedvigSerif.variable} ${ibmPlexMono.variable} h-full antialiased`}>
 			<head>
-				<Script id="google-consent-init" strategy="beforeInteractive">
+				<Script id="google-consent-init" strategy="afterInteractive">
 					{`
 						window.dataLayer = window.dataLayer || [];
 						function gtag(){dataLayer.push(arguments);}
@@ -102,6 +103,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 					<main className="flex-1">{children}</main>
 					<Footer />
 					<CookieBanner />
+					<WebVitals />
 				</NextIntlClientProvider>
 			</body>
 		</html>

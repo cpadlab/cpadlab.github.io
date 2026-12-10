@@ -93,7 +93,7 @@ export default async function PostPage({ params }: Props) {
 	};
 
 	return (
-		<main className="selection:bg-primary selection:text-background">
+		<div className="selection:bg-primary selection:text-background">
 			<script
 				type="application/ld+json"
 				// biome-ignore lint/security/noDangerouslySetInnerHtml: Structured JSON-LD metadata for search engines.
@@ -101,6 +101,6 @@ export default async function PostPage({ params }: Props) {
 			/>
 			<PostHeroSection />
 			<PostArticleSection post={post} content={postContent.content} readingTimeMinutes={postContent.readingTimeMinutes} publishedTime={publishedTime} locale={locale} />
-		</main>
+		</div>
 	);
 }

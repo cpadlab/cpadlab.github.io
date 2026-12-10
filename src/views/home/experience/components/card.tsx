@@ -18,7 +18,7 @@ export const ExperienceCard = ({ data, projectsLabel }: Props) => {
 						<p className="text-xs text-muted-foreground">{data.dates} · {data.location}</p>
 						<div>
 							<a href={data.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-serif md:text-2xl text-xl text-foreground transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50">
-								<img className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`} />
+								<img width={20} height={20} className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`} />
 								<span>{data.company}</span>
 							</a>
 						</div>
@@ -51,7 +51,7 @@ export const ExperienceCard = ({ data, projectsLabel }: Props) => {
 				<p className="text-xs text-muted-foreground">{data.dates} · {data.location}</p>
 				<div>
 					<a href={data.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-serif md:text-xl text-lg text-foreground transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50">
-						<img className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`}/>
+						<img width={20} height={20} className="size-5 shrink-0 rounded-sm object-contain" src={data.logo} alt={`${data.company} Logo`}/>
 						<span>{data.company}</span>
 					</a>
 				</div>

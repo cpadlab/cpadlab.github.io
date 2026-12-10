@@ -38,7 +38,7 @@ export default async function CookiesPage({ params }: Props) {
 	const t = await getTranslations("pages.cookies");
 
 	return (
-		<main className="selection:bg-primary selection:text-background">
+		<div className="selection:bg-primary selection:text-background">
 
 			<PostHeroSection />
 
@@ -122,6 +122,6 @@ export default async function CookiesPage({ params }: Props) {
 
 			</article>
 			
-		</main>
+		</div>
 	);
 }

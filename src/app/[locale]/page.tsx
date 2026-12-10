@@ -26,7 +26,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 	return {
 		title: { absolute: t("title") },
 		description: t("description"),
-		alternates: { canonical: pathname, languages: getAlternateLanguages("/") },
+		alternates: {
+			canonical: pathname,
+			languages: getAlternateLanguages("/"),
+			types: {
+				"application/rss+xml": `${SITE_URL}/rss.xml`,
+				"application/atom+xml": `${SITE_URL}/atom.xml`,
+			},
+		},
 		openGraph: { title: t("title"), description: t("description"), url: pathname === "/" ? SITE_URL : `${SITE_URL}${pathname}`, type: "website" },
 		twitter: { card: "summary_large_image", title: t("title"), description: t("description") },
 	};

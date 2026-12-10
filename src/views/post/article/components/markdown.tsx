@@ -109,7 +109,7 @@ const components: Components = {
 
 		return (
 			// biome-ignore lint/performance/noImgElement: Markdown images have dynamic dimensions and static export uses unoptimized images.
-			<img src={src} alt={alt ?? ""} loading="lazy" className="mx-auto block h-auto w-full max-w-full rounded-lg border border-border" {...props} />
+			<img src={src} alt={alt ?? ""} loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-full rounded-lg border border-border" {...props} />
 		);
 	},
 	a({ href, children, ...props }) {
