@@ -41,11 +41,14 @@ export const Header = () => {
 	}, []);
 
 	return (
-		<header className="grid grid-cols-3 items-center m-4 mb-0">
+		<header className="grid grid-cols-3 items-center md:m-8 m-4 md:mt-4 md:mb-0 mb-0">
 			
             <Link href="/">Carlos Padilla</Link>
 
-			<time className="justify-self-center text-foreground/50" suppressHydrationWarning>{time || "--:--:-- CET"}</time>
+			<div className="justify-self-center flex flex-col items-center text-foreground/50">
+				<time className="justify-self-center text-foreground/50" suppressHydrationWarning>{time || "--:--:-- CET"}</time>
+				<p className="md:block hidden">36.8381° N · 2.4597° W</p>
+			</div>
 
 			<nav className="justify-self-end flex items-center gap-4">
 				<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap md:block hidden" href="/">{t("home")}</Link>
