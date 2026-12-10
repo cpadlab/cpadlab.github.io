@@ -30,3 +30,8 @@
     color: var(--shiki-light);
     background-color: var(--shiki-light-bg);
 }
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+}

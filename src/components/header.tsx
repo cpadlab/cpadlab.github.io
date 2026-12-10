@@ -41,24 +41,26 @@ export const Header = () => {
 	}, []);
 
 	return (
-		<header className="grid grid-cols-3 items-center md:m-8 m-4 md:mt-4 md:mb-0 mb-0">
-			
-            <Link href="/">Carlos Padilla</Link>
+		<div className="md:max-w-[80%] mx-auto w-full">
+			<header className="grid grid-cols-3 selection:bg-primary selection:text-background items-center md:m-8 m-4 md:mt-4 md:mb-0 mb-0">
+				
+				<Link href="/">Carlos Padilla</Link>
 
-			<div className="justify-self-center flex flex-col items-center text-foreground/50">
-				<time className="justify-self-center text-foreground/50" suppressHydrationWarning>{time || "--:--:-- CET"}</time>
-				<p className="md:block hidden">36.8381° N · 2.4597° W</p>
-			</div>
+				<div className="justify-self-center flex flex-col items-center text-foreground/50">
+					<time className="justify-self-center text-foreground/50" suppressHydrationWarning>{time || "--:--:-- CET"}</time>
+					<p className="md:block hidden bg-primary text-background">36.8381° N · 2.4597° W</p>
+				</div>
 
-			<nav className="justify-self-end flex items-center gap-4">
-				<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap md:block hidden" href="/">{t("home")}</Link>
-				<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href="/blog">{t("blog")}</Link>
-                <div className="h-px -rotate-45 w-4 bg-foreground/25" />
-				<NextLink className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href={switchHref} hrefLang={nextLocale}>
-					{nextLocale.toUpperCase()}
-				</NextLink>
-			</nav>
+				<nav className="justify-self-end flex items-center gap-4">
+					<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap md:block hidden" href="/">{t("home")}</Link>
+					<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href="/blog">{t("blog")}</Link>
+					<div className="h-px -rotate-45 w-4 bg-foreground/25" />
+					<NextLink className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href={switchHref} hrefLang={nextLocale}>
+						{nextLocale.toUpperCase()}
+					</NextLink>
+				</nav>
 
-		</header>
+			</header>
+		</div>
 	);
 };

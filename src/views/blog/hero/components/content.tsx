@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
 export const BlogHeroContent = async () => {
+	
 	const t = await getTranslations("pages.blog");
 
 	return (

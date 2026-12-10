@@ -53,19 +53,11 @@ export const BlogArticleCard = ({
 		<li>
 			<article>
 				{hasUrl && !external ? (
-					<Link
-						href={getInternalPostHref(post.url)}
-						className={rowClassName}
-					>
+					<Link href={getInternalPostHref(post.url)} className={rowClassName}>
 						{innerContent}
 					</Link>
 				) : (
-					<a
-						href={hasUrl ? post.url : undefined}
-						target={external ? "_blank" : undefined}
-						rel={external ? "noopener noreferrer" : undefined}
-						className={rowClassName}
-					>
+					<a href={hasUrl ? post.url : undefined} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} className={rowClassName}>
 						{innerContent}
 					</a>
 				)}
