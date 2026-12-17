@@ -4,13 +4,13 @@ import type { BlogPostList } from "@/types/blog";
 export const blogPosts: Record<Locale, BlogPostList> = {
 	en: [
 		/* {
-			id: "engineering-the-hive-soc-sentinel",
-			title: "Why One Model Wasn't Enough: Engineering the Hive Behind SOC Sentinel",
-			date: "Dec 9, 2026",
+			id: "architecture-of-an-agent-based-soc",
+			title: "Why One Model Was Not Enough: Architecture of an Agent-Based SOC",
+			date: "Dec 17, 2026",
 			description:
-				"Internal architecture, local inference bottlenecks, task DAGs, SLM/LLM routing, and GridFS artifacts behind SOC Sentinel's multi-agent orchestration engine.",
+				"DAG orchestration, local models, skills, artifacts and observability to automate security operations without losing control.",
 			category: "Article",
-			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-architecture-stack-en.png",
+			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-evolution-en.jpeg",
 			tags: [
 				"Multi-Agent Systems",
 				"Local AI",
@@ -19,7 +19,7 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 				"RAG",
 				"LLMOps",
 			],
-			url: "/posts/engineering-the-hive-soc-sentinel",
+			url: "/posts/architecture-of-an-agent-based-soc",
 		}, */
 		{
 			id: "fine-tuning-pipeline",
@@ -57,13 +57,13 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 	],
 	es: [
 		/* {
-			id: "engineering-the-hive-soc-sentinel",
-			title: "Por qué un solo modelo no bastaba: ingeniería detrás del Hive de SOC Sentinel",
-			date: "Dec 9, 2026",
+			id: "architecture-of-an-agent-based-soc",
+			title: "Por qué un solo modelo no bastaba: arquitectura de un SOC basado en agentes",
+			date: "Dec 17, 2026",
 			description:
-				"Arquitectura interna, cuellos de botella en inferencia local, DAGs de tareas, enrutamiento SLM/LLM y artefactos GridFS detrás del motor multi-agente de SOC Sentinel.",
+				"Orquestación DAG, modelos locales, skills, artefactos y observabilidad para automatizar operaciones de seguridad sin perder el control.",
 			category: "Article",
-			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-architecture-stack-es.png",
+			cover: "/images/blog/engineering-the-hive-soc-sentinel/01-evolution-es.jpeg",
 			tags: [
 				"Sistemas Multi-Agente",
 				"IA Local",
@@ -72,7 +72,7 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 				"RAG",
 				"LLMOps",
 			],
-			url: "/posts/engineering-the-hive-soc-sentinel",
+			url: "/posts/architecture-of-an-agent-based-soc",
 		}, */
 		{
 			id: "fine-tuning-pipeline",
