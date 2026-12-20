@@ -37,7 +37,7 @@ export const HomeWritingSection = async () => {
 							{otherPosts.map((post, index) => {
 								const postContent = getPostContent(locale, post.id);
 								return (
-									<li key={post.id}>
+									<li key={post.id} className="py-6 first:pt-0 last:pb-0">
 										<HomeWritingCard post={post} locale={locale} readingTimeMinutes={ postContent?.readingTimeMinutes ?? null} index={index + 1} />
 									</li>
 								);

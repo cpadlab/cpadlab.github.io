@@ -3,6 +3,17 @@ import type { BlogPostList } from "@/types/blog";
 
 export const blogPosts: Record<Locale, BlogPostList> = {
 	en: [
+		{
+			id: "py-code-mode",
+			title: "From MCP Tool Calls to Python Programs: Building CodeModePy",
+			date: "Dec 20, 2026",
+			description:
+				"Code Mode for Python: typed APIs generated from MCP tools and model-written programs run in three executors with honest isolation guarantees.",
+			category: "Article",
+			cover: "/images/blog/code-mode-py/01-tool-calls-vs-code-mode-en.jpeg",
+			tags: ["Python", "MCP", "AI Agents", "Code Mode", "Sandboxing", "Open Source"],
+			url: "/posts/py-code-mode",
+		},
 		/* {
 			id: "architecture-of-an-agent-based-soc",
 			title: "Why One Model Was Not Enough: Architecture of an Agent-Based SOC",
@@ -56,6 +67,17 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 		},
 	],
 	es: [
+		{
+			id: "py-code-mode",
+			title: "De llamadas MCP a programas Python: construyendo CodeModePy",
+			date: "Dec 20, 2026",
+			description:
+				"Code Mode para Python: APIs tipadas generadas desde herramientas MCP y programas escritos por modelos ejecutados en tres ejecutores con garantías de aislamiento honestas.",
+			category: "Article",
+			cover: "/images/blog/code-mode-py/01-tool-calls-vs-code-mode-es.jpeg",
+			tags: ["Python", "MCP", "Agentes IA", "Code Mode", "Sandboxing", "Open Source"],
+			url: "/posts/py-code-mode",
+		},
 		/* {
 			id: "architecture-of-an-agent-based-soc",
 			title: "Por qué un solo modelo no bastaba: arquitectura de un SOC basado en agentes",

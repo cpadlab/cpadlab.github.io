@@ -32,5 +32,11 @@
         "babel-plugin-react-compiler": "1.0.0",
         "tailwindcss": "4.3.3",
         "typescript": "^5"
+    },
+    "allowScripts": {
+        "@firebase/util@1.15.4": true,
+        "@parcel/watcher@2.6.0": true,
+        "@swc/core@1.16.30": true,
+        "protobufjs@7.6.6": true
     }
 }
