@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server"
+import { CodeModePyCard } from './components/cmp/card'
 import { FineTuningPipelineCard } from './components/ftp/card'
 import { PatternDiscoveryEngineCard } from './components/pde/card'
 
@@ -15,6 +16,7 @@ export const HomeLaboratoriesSection = async () => {
                     <p>{t("description")}</p>
                 </div>
 
+                <CodeModePyCard />
                 <PatternDiscoveryEngineCard />
                 <FineTuningPipelineCard />
 

@@ -10,7 +10,7 @@ export const PatternDiscoveryEngineContent = async () => {
         <div className="space-y-4">
 
             <div className="flex items-center gap-2 text-foreground/50 font-serif">
-                <p>01 / 2026</p>
+                <p>02 / 2026</p>
                 <div className="md:hidden block h-px flex-1 bg-border" />
             </div>
             
@@ -52,9 +52,14 @@ export const PatternDiscoveryEngineContent = async () => {
                 </li>
             </ul>
             
-            <div className="flex items-center gap-2 text-xs text-background">
+            <div className="flex flex-wrap items-center gap-2 text-xs text-background">
                 <ButtonLink label={t("actions.source_code")} href="https://github.com/cpadlab/pde" />
                 <ButtonLink className="bg-border! text-foreground!" label={t("actions.read_article")} href="/posts/pattern-discovery-engine" />
+                <ButtonLink
+                    className="bg-transparent! border border-border text-foreground! hover:bg-muted transition-colors"
+                    label={t("actions.pypi")}
+                    href="https://pypi.org/project/cp-pde"
+                />
             </div>
             
         </div>

@@ -9,7 +9,7 @@ export const FineTuningPipelineContent = async () => {
         <div className="space-y-4">
 
             <div className="flex items-center gap-2 text-foreground/50 font-serif">
-                <p>02 / 2026</p>
+                <p>03 / 2026</p>
                 <div className="md:hidden block h-px flex-1 bg-border" />
             </div>
             

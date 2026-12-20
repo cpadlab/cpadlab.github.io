@@ -73,7 +73,20 @@
                 },
                 "actions": {
                     "source_code": "Source Code",
-                    "read_article": "Read Article"
+                    "read_article": "Read Article",
+                    "pypi": "PyPI"
+                },
+                "cmp": {
+                    "title": "CodeModePy",
+                    "description": "Code Mode for Python: connect to any MCP server, generate deterministic typed Python APIs from tool schemas, and execute model-written programs across three executors with honest isolation guarantees.",
+                    "domain": "AI Agent Infrastructure",
+                    "methods": {
+                        "codegen": "TypedDict Codegen"
+                    },
+                    "focus": {
+                        "sandboxing": "Sandboxing",
+                        "broker": "RPC Broker"
+                    }
                 },
                 "pde": {
                     "title": "Pattern Discovery Engine",
