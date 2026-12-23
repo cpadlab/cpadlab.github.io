@@ -4,6 +4,16 @@ import type { BlogPostList } from "@/types/blog";
 export const blogPosts: Record<Locale, BlogPostList> = {
 	en: [
 		{
+			id: "code-mode-real-numbers",
+			title: "Code Mode with real numbers: the same model, eight times fewer tokens",
+			date: "Dec 22, 2026",
+			description: "Five real missions, the same local model and two ways of using tools: tool calls versus Python programs. What improved, what failed and what remains unresolved.",
+			category: "Article",
+			cover: "/images/blog/code-mode-real-numbers/00-cover.jpeg",
+			tags: ["Python", "AI Agents", "Code Mode", "MCP", "Sandboxing", "SLM"],
+			url: "/posts/code-mode-real-numbers",
+		},
+		{
 			id: "py-code-mode",
 			title: "From MCP Tool Calls to Python Programs: Building CodeModePy",
 			date: "Dec 20, 2026",
@@ -67,6 +77,16 @@ export const blogPosts: Record<Locale, BlogPostList> = {
 		},
 	],
 	es: [
+		{
+			id: "code-mode-real-numbers",
+			title: "Code Mode con números reales: el mismo modelo, ocho veces menos tokens",
+			date: "Dec 22, 2026",
+			description: "Cinco misiones reales, el mismo modelo local y dos formas de usar herramientas: tool calls frente a programas Python. Qué mejoró, qué falló y qué sigue sin resolver.",
+			category: "Article",
+			cover: "/images/blog/code-mode-real-numbers/00-cover.jpeg",
+			tags: ["Python", "Agentes IA", "Code Mode", "MCP", "Sandboxing", "SLM"],
+			url: "/posts/code-mode-real-numbers",
+		},
 		{
 			id: "py-code-mode",
 			title: "De llamadas MCP a programas Python: construyendo CodeModePy",

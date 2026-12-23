@@ -9,7 +9,7 @@ export const HomeWritingSection = async () => {
 	
 	const locale = await getLocale();
 	const t = await getTranslations("pages.home.writing");
-	const posts = getRecentPosts(locale, 5);
+	const posts = getRecentPosts(locale, 3);
 
 	if (posts.length === 0) {
 		return null;
