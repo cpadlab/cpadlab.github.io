@@ -10,15 +10,16 @@ export const FineTuningPipelineContent = async () => {
 
             <div className="flex items-center gap-2 text-foreground/50 font-serif">
                 <p>03 / 2026</p>
-                <div className="md:hidden block h-px flex-1 bg-border" />
+                <div className="block h-px flex-1 bg-border" />
             </div>
             
             <div>
                 <a target="_blank" rel="noopener noreferrer" href="https://github.com/cpadlab/ft-pipeline" className="transition-colors hover:text-primary">
                     <h3 className="md:text-3xl text-xl font-serif">{t("ftp.title")}</h3>
                 </a>
-                <p>{t("ftp.description")}</p>
+                <p className="line-clamp-2 min-h-12">{t("ftp.description")}</p>
             </div>
+            
             <ul className="divide-y divide-border border-y border-border">
                 <li className="flex items-center justify-between gap-2 py-2">
                     <p>{t("labels.domain")}</p>

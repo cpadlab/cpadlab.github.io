@@ -56,14 +56,14 @@
                 "projects_label": "Projects"
             },
             "writing": {
-                "title": "Writing",
+                "title": "The notebook",
                 "view_all": "View all articles",
                 "latest": "Latest",
                 "read_article": "Read article",
                 "reading_time": "{minutes} min read"
             },
             "laboratories": {
-                "title": "Laboratories",
+                "title": "Independent work",
                 "description": "A space for experimentation, exploration and independent engineering.",
                 "labels": {
                     "domain": "Domain",

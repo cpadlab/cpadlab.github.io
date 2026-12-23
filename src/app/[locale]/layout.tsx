@@ -7,6 +7,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { CookieBanner } from "@/components/cookies";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { HeroBanner } from "@/components/hero-banner";
 import { WebVitals } from "@/components/web-vitals";
 import { getAlternateLanguages, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -101,6 +102,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 			<body className="min-h-full flex flex-col font-sans">
 				<NextIntlClientProvider messages={messages}>
 					<Header />
+					<HeroBanner />
 					<main className="flex-1">{children}</main>
 					<Footer />
 					<CookieBanner />

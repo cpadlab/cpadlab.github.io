@@ -11,14 +11,14 @@ export const PatternDiscoveryEngineContent = async () => {
 
             <div className="flex items-center gap-2 text-foreground/50 font-serif">
                 <p>02 / 2026</p>
-                <div className="md:hidden block h-px flex-1 bg-border" />
+                <div className="block h-px flex-1 bg-border" />
             </div>
             
             <div>
                 <Link href="/posts/pattern-discovery-engine" className="transition-colors hover:text-primary">
                     <h3 className="md:text-3xl text-xl font-serif">{t("pde.title")}</h3>
                 </Link>
-                <p>{t("pde.description")}</p>
+                <p className="line-clamp-2 min-h-12">{t("pde.description")}</p>
             </div>
             
             <ul className="divide-y divide-border border-y border-border">
@@ -55,11 +55,7 @@ export const PatternDiscoveryEngineContent = async () => {
             <div className="flex flex-wrap items-center gap-2 text-xs text-background">
                 <ButtonLink label={t("actions.source_code")} href="https://github.com/cpadlab/pde" />
                 <ButtonLink className="bg-border! text-foreground!" label={t("actions.read_article")} href="/posts/pattern-discovery-engine" />
-                <ButtonLink
-                    className="bg-transparent! border border-border text-foreground! hover:bg-muted transition-colors"
-                    label={t("actions.pypi")}
-                    href="https://pypi.org/project/cp-pde"
-                />
+                <ButtonLink className="bg-transparent! border border-border text-foreground! hover:bg-muted transition-colors" label={t("actions.pypi")} href="https://pypi.org/project/cp-pde" />
             </div>
             
         </div>
