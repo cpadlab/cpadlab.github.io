@@ -56,14 +56,14 @@
                 "projects_label": "Proyectos"
             },
             "writing": {
-                "title": "Escritos",
+                "title": "El cuaderno",
                 "view_all": "Ver todos los artículos",
                 "latest": "Último",
                 "read_article": "Leer artículo",
                 "reading_time": "{minutes} min de lectura"
             },
             "laboratories": {
-                "title": "Laboratorios",
+                "title": "Trabajo independiente",
                 "description": "Un espacio para la experimentación, la exploración y la ingeniería independiente.",
                 "labels": {
                     "domain": "Dominio",

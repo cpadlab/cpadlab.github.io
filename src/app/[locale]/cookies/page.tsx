@@ -6,7 +6,6 @@ import { getAlternateLanguages, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { BackLink } from "@/views/blog/components/back-link";
 import { ManageCookiesButton } from "@/views/cookies/manage-button";
-import { PostHeroSection } from "@/views/post/hero/section";
 
 type Props = {
 	params: Promise<{ locale: string }>;
@@ -40,7 +39,6 @@ export default async function CookiesPage({ params }: Props) {
 	return (
 		<div className="selection:bg-primary selection:text-background">
 
-			<PostHeroSection />
 
 			<article className="mx-auto w-full max-w-4xl min-w-0 px-4 py-4">
 

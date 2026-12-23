@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server"
 import { CodeModePyCard } from './components/cmp/card'
 import { FineTuningPipelineCard } from './components/ftp/card'
 import { PatternDiscoveryEngineCard } from './components/pde/card'
+import { LaboratoriesSlider } from './components/slider'
 
 export const HomeLaboratoriesSection = async () => {
 
@@ -16,9 +17,11 @@ export const HomeLaboratoriesSection = async () => {
                     <p>{t("description")}</p>
                 </div>
 
-                <CodeModePyCard />
-                <PatternDiscoveryEngineCard />
-                <FineTuningPipelineCard />
+                <LaboratoriesSlider>
+                    <CodeModePyCard />
+                    <PatternDiscoveryEngineCard />
+                    <FineTuningPipelineCard />
+                </LaboratoriesSlider>
 
             </section>    
         </div>

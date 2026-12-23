@@ -8,7 +8,6 @@ import { getPostById } from "@/utils/blog";
 import { SITE_URL } from "@/utils/feeds";
 import { getAllStaticPostParams, getPostContent, hasPostContent } from "@/utils/posts";
 import { PostArticleSection } from "@/views/post/article/section";
-import { PostHeroSection } from "@/views/post/hero/section";
 
 type Props = {
 	params: Promise<{ locale: string; slug: string }>;
@@ -99,7 +98,6 @@ export default async function PostPage({ params }: Props) {
 				// biome-ignore lint/security/noDangerouslySetInnerHtml: Structured JSON-LD metadata for search engines.
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
 			/>
-			<PostHeroSection />
 			<PostArticleSection post={post} content={postContent.content} readingTimeMinutes={postContent.readingTimeMinutes} publishedTime={publishedTime} locale={locale} />
 		</div>
 	);
