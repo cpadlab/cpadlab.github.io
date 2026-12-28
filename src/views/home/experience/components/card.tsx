@@ -1,4 +1,5 @@
 import type { WorkExperience } from "@/types/experience";
+import { ExperienceProjectsCollapsible } from "./projects-collapsible";
 
 interface Props {
 	data: WorkExperience;
@@ -12,7 +13,7 @@ export const ExperienceCard = ({ data, projectsLabel }: Props) => {
 	if (hasProjects && data.projects) {
 		return (
 			<li className="py-6 first:pt-0 last:pb-0">
-				<div className="grid md:grid-cols-3 gap-6 md:gap-8">
+				<div className="grid md:grid-cols-3 gap-3 md:gap-8">
 					
 					<div className="space-y-1.5">
 						<p className="text-xs text-muted-foreground">{data.dates} · {data.location}</p>
@@ -25,8 +26,7 @@ export const ExperienceCard = ({ data, projectsLabel }: Props) => {
 						<p className="text-sm text-foreground/75">{data.job}</p>
 					</div>
 
-					<div className="md:col-span-2 space-y-3">
-						<p className="text-[11px] uppercase text-muted-foreground">{projectsLabel}</p>
+					<ExperienceProjectsCollapsible label={projectsLabel} count={data.projects.length}>
 						<ul className="divide-y divide-border">
 							{data.projects.map((item) => (
 								<li key={item.name} className="grid sm:grid-cols-5 gap-1.5 sm:gap-6 py-4 first:pt-0 last:pb-0">
@@ -38,7 +38,7 @@ export const ExperienceCard = ({ data, projectsLabel }: Props) => {
 								</li>
 							))}
 						</ul>
-					</div>
+					</ExperienceProjectsCollapsible>
 
 				</div>
 			</li>

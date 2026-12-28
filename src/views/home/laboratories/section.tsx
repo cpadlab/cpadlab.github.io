@@ -1,40 +1,78 @@
 import { getTranslations } from "next-intl/server"
-import { CodeModePyCard } from './components/cmp/card'
-import { FineTuningPipelineCard } from './components/ftp/card'
-import { PatternDiscoveryEngineCard } from './components/pde/card'
-import { LaboratoriesSlider } from './components/slider'
+import { LaboratoriesShowcase, type LabItem } from './components/showcase'
 
 export const HomeLaboratoriesSection = async () => {
 
     const t = await getTranslations("pages.home.laboratories");
 
-    const labs = [
-        { 
-            year: "2026", 
-            content: <CodeModePyCard key="cmp" />
+    const labels = {
+        domain: t("labels.domain"),
+        core: t("labels.core"),
+        methods: t("labels.methods"),
+        focus: t("labels.focus"),
+    };
+
+    const labs: LabItem[] = [
+        {
+            id: "cmp",
+            year: "2026",
+            title: t("cmp.title"),
+            description: t("cmp.description"),
+            href: "/posts/py-code-mode",
+            domain: t("cmp.domain"),
+            core: ["Python", "MCP", "JSON Schema"],
+            methods: ["Code Mode", t("cmp.methods.codegen")],
+            focus: [t("cmp.focus.sandboxing"), t("cmp.focus.broker")],
+            actions: [
+                { label: t("actions.source_code"), href: "https://github.com/cpadlab/pycodemode", external: true },
+                { label: t("actions.read_article"), href: "/posts/py-code-mode" },
+                { label: t("actions.pypi"), href: "https://pypi.org/project/codemodepy/", external: true },
+            ],
         },
-        { 
-            year: "2026", 
-            content: <PatternDiscoveryEngineCard key="pde" />
+        {
+            id: "pde",
+            year: "2026",
+            title: t("pde.title"),
+            description: t("pde.description"),
+            href: "/posts/pattern-discovery-engine",
+            domain: t("pde.domain"),
+            core: ["Python", "NumPy", "SciPy"],
+            methods: [t("pde.methods.clustering"), t("pde.methods.conformal")],
+            focus: [t("pde.focus.anomaly"), t("pde.focus.pattern")],
+            actions: [
+                { label: t("actions.source_code"), href: "https://github.com/cpadlab/pde", external: true },
+                { label: t("actions.read_article"), href: "/posts/pattern-discovery-engine" },
+                { label: t("actions.pypi"), href: "https://pypi.org/project/cp-pde", external: true },
+            ],
         },
-        { 
-            year: "2026", 
-            content: <FineTuningPipelineCard key="ftp" />
+        {
+            id: "ftp",
+            year: "2026",
+            title: t("ftp.title"),
+            description: t("ftp.description"),
+            href: "https://github.com/cpadlab/ft-pipeline",
+            external: true,
+            domain: t("ftp.domain"),
+            core: ["Python", "PyTorch", "Hugging Face"],
+            methods: ["QLoRA", "SFT", t("ftp.methods.synthetic")],
+            focus: ["LoRA Merge", "Ollama"],
+            actions: [
+                { label: t("actions.source_code"), href: "https://github.com/cpadlab/ft-pipeline", external: true },
+                { label: t("actions.read_article"), href: "/posts/fine-tuning-pipeline" },
+            ],
         },
     ];
 
     return (
         <div className="md:max-w-[80%] mx-auto">
-            <section className="m-4 space-y-4 mx-auto selection:bg-primary selection:text-background px-4 py-4">
+            <section className="m-4 space-y-6 mx-auto selection:bg-primary selection:text-background px-4 py-4">
             
                 <div>
                     <h2 className="font-serif md:text-2xl text-lg"><span className='text-primary'>01.</span> {t("title")}</h2>
                     <p>{t("description")}</p>
                 </div>
 
-                <LaboratoriesSlider years={labs.map((lab) => lab.year)}>
-                    {labs.map((lab) => lab.content)}
-                </LaboratoriesSlider>
+                <LaboratoriesShowcase labs={labs} labels={labels} />
 
             </section>    
         </div>

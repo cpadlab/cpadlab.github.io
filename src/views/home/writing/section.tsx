@@ -28,7 +28,18 @@ export const HomeWritingSection = async () => {
 					</h2>
 				</div>
 
-				<div className={`grid gap-8 ${otherPosts.length > 0 ? "md:grid-cols-2" : ""}`}>
+				<ul className="divide-y divide-border md:hidden">
+					{posts.map((post, index) => {
+						const postContent = getPostContent(locale, post.id);
+						return (
+							<li key={post.id} className="py-6 first:pt-0 last:pb-0">
+								<HomeWritingCard post={post} locale={locale} readingTimeMinutes={postContent?.readingTimeMinutes ?? null} index={index} />
+							</li>
+						);
+					})}
+				</ul>
+
+				<div className={`hidden md:grid gap-8 ${otherPosts.length > 0 ? "md:grid-cols-2" : ""}`}>
 					
 					<HomeWritingCard post={featuredPost} locale={locale} readingTimeMinutes={ featuredContent?.readingTimeMinutes ?? null} featured={true} />
 
