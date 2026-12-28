@@ -1,26 +1,21 @@
 import { getTranslations } from "next-intl/server"
 import { ButtonLink } from "@/components/button-link"
-import { Link } from "@/i18n/navigation"
+import { LabCollapsible } from "../collapsible"
 
 export const PatternDiscoveryEngineContent = async () => {
 
     const t = await getTranslations("pages.home.laboratories");
 
     return (
-        <div className="space-y-4">
+        <LabCollapsible title={t("pde.title")} href="/posts/pattern-discovery-engine" description={t("pde.description")}
+            header={
+                <div className="hidden items-center gap-2 text-foreground/50 font-serif md:flex">
+                    <p>02 / 2026</p>
+                    <div className="block h-px flex-1 bg-border" />
+                </div>
+            }
+        >
 
-            <div className="flex items-center gap-2 text-foreground/50 font-serif">
-                <p>02 / 2026</p>
-                <div className="block h-px flex-1 bg-border" />
-            </div>
-            
-            <div>
-                <Link href="/posts/pattern-discovery-engine" className="transition-colors hover:text-primary">
-                    <h3 className="md:text-3xl text-xl font-serif">{t("pde.title")}</h3>
-                </Link>
-                <p className="line-clamp-2 min-h-12">{t("pde.description")}</p>
-            </div>
-            
             <ul className="divide-y divide-border border-y border-border">
                 <li className="flex items-center justify-between gap-2 py-2">
                     <p>{t("labels.domain")}</p>
@@ -58,6 +53,6 @@ export const PatternDiscoveryEngineContent = async () => {
                 <ButtonLink className="bg-transparent! border border-border text-foreground! hover:bg-muted transition-colors" label={t("actions.pypi")} href="https://pypi.org/project/cp-pde" />
             </div>
             
-        </div>
+        </LabCollapsible>
     )
 }

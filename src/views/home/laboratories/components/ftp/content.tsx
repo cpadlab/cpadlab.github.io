@@ -1,24 +1,20 @@
 import { getTranslations } from "next-intl/server"
 import { ButtonLink } from "@/components/button-link"
+import { LabCollapsible } from "../collapsible"
 
 export const FineTuningPipelineContent = async () => {
     
     const t = await getTranslations("pages.home.laboratories");
 
     return (
-        <div className="space-y-4">
-
-            <div className="flex items-center gap-2 text-foreground/50 font-serif">
-                <p>03 / 2026</p>
-                <div className="block h-px flex-1 bg-border" />
-            </div>
-            
-            <div>
-                <a target="_blank" rel="noopener noreferrer" href="https://github.com/cpadlab/ft-pipeline" className="transition-colors hover:text-primary">
-                    <h3 className="md:text-3xl text-xl font-serif">{t("ftp.title")}</h3>
-                </a>
-                <p className="line-clamp-2 min-h-12">{t("ftp.description")}</p>
-            </div>
+        <LabCollapsible title={t("ftp.title")} href="https://github.com/cpadlab/ft-pipeline" external description={t("ftp.description")}
+            header={
+                <div className="hidden items-center gap-2 text-foreground/50 font-serif md:flex">
+                    <p>03 / 2026</p>
+                    <div className="block h-px flex-1 bg-border" />
+                </div>
+            }
+        >
             
             <ul className="divide-y divide-border border-y border-border">
                 <li className="flex items-center justify-between gap-2 py-2">
@@ -57,6 +53,6 @@ export const FineTuningPipelineContent = async () => {
                 <ButtonLink className="bg-border! text-foreground!" label={t("actions.read_article")} href="/posts/fine-tuning-pipeline" />
             </div>
 
-        </div>
+        </LabCollapsible>
     )
 }

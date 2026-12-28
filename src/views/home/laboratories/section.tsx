@@ -8,6 +8,21 @@ export const HomeLaboratoriesSection = async () => {
 
     const t = await getTranslations("pages.home.laboratories");
 
+    const labs = [
+        { 
+            year: "2026", 
+            content: <CodeModePyCard key="cmp" />
+        },
+        { 
+            year: "2026", 
+            content: <PatternDiscoveryEngineCard key="pde" />
+        },
+        { 
+            year: "2026", 
+            content: <FineTuningPipelineCard key="ftp" />
+        },
+    ];
+
     return (
         <div className="md:max-w-[80%] mx-auto">
             <section className="m-4 space-y-4 mx-auto selection:bg-primary selection:text-background px-4 py-4">
@@ -17,10 +32,8 @@ export const HomeLaboratoriesSection = async () => {
                     <p>{t("description")}</p>
                 </div>
 
-                <LaboratoriesSlider>
-                    <CodeModePyCard />
-                    <PatternDiscoveryEngineCard />
-                    <FineTuningPipelineCard />
+                <LaboratoriesSlider years={labs.map((lab) => lab.year)}>
+                    {labs.map((lab) => lab.content)}
                 </LaboratoriesSlider>
 
             </section>    
