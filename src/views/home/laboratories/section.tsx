@@ -14,6 +14,22 @@ export const HomeLaboratoriesSection = async () => {
 
     const labs: LabItem[] = [
         {
+            id: "sat",
+            year: "2027",
+            title: t("sat.title"),
+            description: t("sat.description"),
+            href: "https://cpadlab.github.io/satellites/",
+            external: true,
+            domain: t("sat.domain"),
+            core: ["React", "MapLibre GL", "TypeScript"],
+            methods: [t("sat.methods.orbital"), t("sat.methods.passes")],
+            focus: [t("sat.focus.ux"), t("sat.focus.realtime")],
+            actions: [
+                { label: t("actions.live_demo"), href: "https://cpadlab.github.io/satellites/", external: true },
+                { label: t("actions.source_code"), href: "https://github.com/cpadlab/satellites", external: true },
+            ],
+        },
+        {
             id: "cmp",
             year: "2026",
             title: t("cmp.title"),

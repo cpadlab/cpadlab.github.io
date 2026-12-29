@@ -74,7 +74,21 @@
                 "actions": {
                     "source_code": "Source Code",
                     "read_article": "Read Article",
-                    "pypi": "PyPI"
+                    "pypi": "PyPI",
+                    "live_demo": "Live Demo"
+                },
+                "sat": {
+                    "title": "Satellites",
+                    "description": "A live orbital tracker built as a UX exercise: thousands of satellites propagated in the browser with SGP4, curated layers, upcoming passes over you, time travel and shareable links, with no backend.",
+                    "domain": "UX and Data Visualization",
+                    "methods": {
+                        "orbital": "SGP4 Propagation",
+                        "passes": "Pass Prediction"
+                    },
+                    "focus": {
+                        "ux": "Interaction Design",
+                        "realtime": "Real Time"
+                    }
                 },
                 "cmp": {
                     "title": "CodeModePy",

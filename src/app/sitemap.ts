@@ -85,5 +85,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		};
 	});
 
-	return [...staticEntries, ...postEntries];
+	const satellitesEntry = {
+		url: `${siteUrl}/satellites/`,
+		lastModified: now,
+		changeFrequency: "weekly" as const,
+		priority: 0.9,
+	};
+
+	return [...staticEntries, satellitesEntry, ...postEntries];
 }

@@ -74,7 +74,21 @@
                 "actions": {
                     "source_code": "Código Fuente",
                     "read_article": "Leer Artículo",
-                    "pypi": "PyPI"
+                    "pypi": "PyPI",
+                    "live_demo": "Ver Demo"
+                },
+                "sat": {
+                    "title": "Satellites",
+                    "description": "Un rastreador orbital en vivo construido como ejercicio de UX: miles de satélites propagados en el navegador con SGP4, capas curadas, próximos pasos sobre ti, viaje en el tiempo y enlaces compartibles, sin backend.",
+                    "domain": "UX y Visualización de Datos",
+                    "methods": {
+                        "orbital": "Propagación SGP4",
+                        "passes": "Predicción de pasos"
+                    },
+                    "focus": {
+                        "ux": "Diseño de Interacción",
+                        "realtime": "Tiempo Real"
+                    }
                 },
                 "cmp": {
                     "title": "CodeModePy",
