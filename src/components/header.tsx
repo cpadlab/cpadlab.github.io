@@ -53,6 +53,7 @@ export const Header = () => {
 
 				<nav className="justify-self-end flex items-center gap-4">
 					<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap md:block hidden" href="/">{t("home")}</Link>
+					<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap md:block hidden" href="/projects">{t("projects")}</Link>
 					<Link className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href="/blog">{t("blog")}</Link>
 					<div className="h-px -rotate-45 w-4 bg-foreground/25" />
 					<NextLink className="transition-colors underline underline-offset-4 decoration-border hover:decoration-foreground/50 whitespace-nowrap" href={switchHref} hrefLang={nextLocale}>

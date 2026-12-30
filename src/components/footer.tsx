@@ -80,6 +80,11 @@ export const Footer = () => {
 								</Link>
 							</li>
 							<li>
+								<Link href="/projects" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
+									<span>{t("projects")}</span>
+								</Link>
+							</li>
+							<li>
 								<Link href="/blog" className="text-foreground/75 transition-colors underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-foreground/50">
 									<span>{t("blog")}</span>
 								</Link>

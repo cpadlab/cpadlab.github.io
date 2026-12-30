@@ -16,7 +16,8 @@
     "components": {
         "header": {
             "home": "Inicio",
-            "blog": "Blog"
+            "blog": "Blog",
+            "projects": "Proyectos"
         },
         "footer": {
             "tagline": "Construyendo software, automatizaciones de seguridad y herramientas desde Almería, España.",
@@ -24,6 +25,7 @@
             "connect": "Conectar",
             "home": "Inicio",
             "blog": "Blog",
+            "projects": "Proyectos",
             "cookie_policy": "Política de cookies",
             "based_in": "Almería, España —",
             "rights": "Todos los derechos reservados.",
@@ -65,6 +67,7 @@
             "laboratories": {
                 "title": "Trabajo independiente",
                 "description": "Un espacio para la experimentación, la exploración y la ingeniería independiente.",
+                "view_all": "Ver todos los proyectos",
                 "labels": {
                     "domain": "Dominio",
                     "core": "Núcleo",
@@ -79,7 +82,7 @@
                 },
                 "sat": {
                     "title": "Satellites",
-                    "description": "Un rastreador orbital en vivo construido como ejercicio de UX: miles de satélites propagados en el navegador con SGP4, capas curadas, próximos pasos sobre ti, viaje en el tiempo y enlaces compartibles, sin backend.",
+                    "description": "Un rastreador orbital en vivo construido como ejercicio de UX: miles de satélites propagados en el navegador con SGP4, capas curadas, próximos pasos sobre ti y enlaces compartibles.",
                     "domain": "UX y Visualización de Datos",
                     "methods": {
                         "orbital": "Propagación SGP4",
@@ -141,6 +144,15 @@
                 }
             },
             "posts_count": "{count} publicaciones"
+        },
+        "projects": {
+            "metadata": {
+                "title": "Proyectos",
+                "description": "Proyectos independientes de Carlos Padilla: herramientas, librerías y experimentos."
+            },
+            "back_to_home": "Volver al inicio",
+            "title": "Cosas que he <serif>construido</serif>.",
+            "description": "Herramientas, librerías y experimentos independientes, del rastreador orbital a la infraestructura de agentes."
         },
         "post": {
             "back_to_blog": "Volver al blog",

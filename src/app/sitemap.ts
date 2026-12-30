@@ -13,6 +13,7 @@ const siteUrl = (
 const routes = [
 	{ href: "/", changeFrequency: "weekly", priority: 1.0 },
 	{ href: "/blog", changeFrequency: "daily", priority: 0.8 },
+	{ href: "/projects", changeFrequency: "weekly", priority: 0.8 },
 ] as const;
 
 function buildUrl(

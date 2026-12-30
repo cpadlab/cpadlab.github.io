@@ -1,4 +1,6 @@
+import { ArrowRightIcon } from "@keyline-icons/react"
 import { getTranslations } from "next-intl/server"
+import { Link } from "@/i18n/navigation"
 import { LaboratoriesShowcase, type LabItem } from './components/showcase'
 
 export const HomeLaboratoriesSection = async () => {
@@ -89,6 +91,13 @@ export const HomeLaboratoriesSection = async () => {
                 </div>
 
                 <LaboratoriesShowcase labs={labs} labels={labels} />
+
+                <div>
+                    <Link href="/projects" className="inline-flex items-center gap-1.5 text-xs uppercase text-muted-foreground transition-colors hover:text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground/50">
+                        <span>{t("view_all")}</span>
+                        <ArrowRightIcon aria-hidden="true" className="size-3.5" />
+                    </Link>
+                </div>
 
             </section>    
         </div>

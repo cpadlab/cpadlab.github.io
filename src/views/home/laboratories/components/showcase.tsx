@@ -86,7 +86,8 @@ export const LaboratoriesShowcase = ({ labs, labels }: { labs: LabItem[]; labels
 
 	const [activeId, setActiveId] = useState(labs[0]?.id ?? "");
 	const activeIndex = Math.max(0, labs.findIndex((lab) => lab.id === activeId));
-	const active = labs[activeIndex] ?? labs[0];
+	const desktopLabs = labs.slice(0, 3);
+	const active = desktopLabs[activeIndex] ?? desktopLabs[0];
 
 	if (!active) return null;
 
@@ -117,10 +118,10 @@ export const LaboratoriesShowcase = ({ labs, labels }: { labs: LabItem[]; labels
 			<div className="hidden md:grid md:grid-cols-2 md:items-stretch md:gap-8">
 
 				<div className="flex flex-col">
-					{labs.map((lab, index) => {
+					{desktopLabs.map((lab, index) => {
 						const isActive = lab.id === active.id;
-						const showYear = lab.year !== labs[index - 1]?.year;
-						const isLastInGroup = lab.year !== labs[index + 1]?.year;
+						const showYear = lab.year !== desktopLabs[index - 1]?.year;
+						const isLastInGroup = lab.year !== desktopLabs[index + 1]?.year;
 						return (
 							<div key={lab.id}>
 								{showYear && (
@@ -150,10 +151,6 @@ export const LaboratoriesShowcase = ({ labs, labels }: { labs: LabItem[]; labels
 							return (
 								<article key={lab.id} aria-hidden={!isActive} className={`col-start-1 row-start-1 flex h-full flex-col justify-between gap-4 transition-[translate,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${position}`}>
 									<div className="space-y-4">
-										<div className="flex items-center gap-2 font-serif text-foreground/50">
-											<p>{String(index + 1).padStart(2, "0")} / {lab.year}</p>
-											<div className="block h-px flex-1 bg-border" />
-										</div>
 
 										<div>
 											<LabLink href={lab.href} external={lab.external} className="transition-colors hover:text-primary">

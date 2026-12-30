@@ -16,7 +16,8 @@
     "components": {
         "header": {
             "home": "Home",
-            "blog": "Blog"
+            "blog": "Blog",
+            "projects": "Projects"
         },
         "footer": {
             "tagline": "Building software, security automations, and tools from Almería, Spain.",
@@ -24,6 +25,7 @@
             "connect": "Connect",
             "home": "Home",
             "blog": "Blog",
+            "projects": "Projects",
             "cookie_policy": "Cookie Policy",
             "based_in": "Almería, Spain —",
             "rights": "All rights reserved.",
@@ -65,6 +67,7 @@
             "laboratories": {
                 "title": "Independent work",
                 "description": "A space for experimentation, exploration and independent engineering.",
+                "view_all": "View all projects",
                 "labels": {
                     "domain": "Domain",
                     "core": "Core",
@@ -79,7 +82,7 @@
                 },
                 "sat": {
                     "title": "Satellites",
-                    "description": "A live orbital tracker built as a UX exercise: thousands of satellites propagated in the browser with SGP4, curated layers, upcoming passes over you, time travel and shareable links, with no backend.",
+                    "description": "A live orbital tracker built as a UX exercise: thousands of satellites propagated in the browser with SGP4, curated layers, upcoming passes over you and shareable links.",
                     "domain": "UX and Data Visualization",
                     "methods": {
                         "orbital": "SGP4 Propagation",
@@ -141,6 +144,15 @@
                 }
             },
             "posts_count": "{count} posts"
+        },
+        "projects": {
+            "metadata": {
+                "title": "Projects",
+                "description": "Independent projects by Carlos Padilla: tools, libraries and experiments."
+            },
+            "back_to_home": "Back to home",
+            "title": "Things I have <serif>built</serif>.",
+            "description": "Independent tools, libraries and experiments, from an orbital tracker to agent infrastructure."
         },
         "post": {
             "back_to_blog": "Back to blog",
